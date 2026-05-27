@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3703652947445691"
+     crossorigin="anonymous"></script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://base44.com/logo_v2.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Eagersky — Student Accommodation in Tanzania</title>
+    <meta name="description" content="Find verified student hostels, apartments, and rooms near your campus in Tanzania." />
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBlPsqVMp1P0eREpXC_YcDdRA67HPzAraw&libraries=places"></script>
+    <script type="module" crossorigin src="/assets/index-DY3bg8XX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-VNfvaaGt.css">
+    <script type="module">
+if (window.self === window.top) {
+  let lastPath = "";
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  function trackPageView() {
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  trackPageView();
+}
+</script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
